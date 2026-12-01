@@ -1,5 +1,17 @@
 [
   {
+    "id": "a2f7cb10",
+    "title": "December 2026 Subscriber Promotions",
+    "category": "NEWS",
+    "date": "2026-12-01T18:05:03.000Z",
+    "summary": "RSI-Beitrag mit dem Titel „December 2026 Subscriber Promotions“. Die Einzelheiten stehen in der Originalmeldung.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
+    "source": "RSI Comm-Link",
+    "ai": false,
+    "summaryBasis": "Titel",
+    "summaryVersion": "0.10.3"
+  },
+  {
     "id": "8c8e5a6a",
     "title": "This Week In Star Citizen - November 30, 2026",
     "category": "NEWS",
@@ -706,17 +718,5 @@
     "ai": false,
     "summaryBasis": "Titel",
     "summaryVersion": "0.10.1"
-  },
-  {
-    "id": "af211bf0",
-    "title": "Star Citizen Alpha 4101",
-    "category": "PATCH NOTES",
-    "date": "2026-09-16T18:20:03.000Z",
-    "summary": "Offizielle Mitteilung zu Star Citizen Alpha 4101. Die konkreten Änderungen findest du in den verlinkten Patch Notes.",
-    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21218-Star-Citizen-Alpha-4101",
-    "source": "RSI Comm-Link",
-    "ai": false,
-    "summaryBasis": "Titel",
-    "summaryVersion": "0.10.3"
   }
 ]
