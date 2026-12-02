@@ -1,5 +1,17 @@
 [
   {
+    "id": "df3f6ed9",
+    "title": "Roadmap Roundup December 2 2026",
+    "category": "ROADMAP",
+    "date": "2026-12-02T21:55:03.000Z",
+    "summary": "RSI veröffentlicht „Roadmap Roundup December 2 2026“. Welche Punkte des Entwicklungsplans besprochen werden, steht in der Originalmeldung.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026",
+    "source": "RSI Comm-Link",
+    "ai": false,
+    "summaryBasis": "Titel",
+    "summaryVersion": "0.10.3"
+  },
+  {
     "id": "a2f7cb10",
     "title": "December 2026 Subscriber Promotions",
     "category": "NEWS",
@@ -706,17 +718,5 @@
     "ai": false,
     "summaryBasis": "Titel",
     "summaryVersion": "0.10.3"
-  },
-  {
-    "id": "373157c",
-    "title": "This Week in Star Citizen - September 21, 2026",
-    "category": "NEWS",
-    "date": "2026-09-21T20:00:00.000Z",
-    "summary": "Wochenüberblick vom 21. September 2026. Die konkreten Themen stehen in der Originalmeldung.",
-    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21339-This-Week-In-Star-Citizen",
-    "source": "RSI Comm-Link",
-    "ai": false,
-    "summaryBasis": "Titel",
-    "summaryVersion": "0.10.1"
   }
 ]
