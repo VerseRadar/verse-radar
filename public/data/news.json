@@ -588,6 +588,18 @@
     "summaryVersion": "0.10.3"
   },
   {
+    "id": "65a0ce5c",
+    "title": "Star Citizen | Behind the Ships: RSI Constellation Mk V Centaurus : Video",
+    "category": "SCHIFFE",
+    "date": "2026-10-14T16:00:00.000Z",
+    "summary": "RSI-Beitrag mit dem Titel „Star Citizen | Behind the Ships: RSI Constellation Mk V Centaurus : Video“. Die Einzelheiten stehen in der Originalmeldung.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21381-Star-Citizen-Behind-The-Ships-RSI-Constellation-Mk-V-Centaurus-Video",
+    "source": "RSI Comm-Link",
+    "ai": false,
+    "summaryBasis": "Titel",
+    "summaryVersion": "0.10.3"
+  },
+  {
     "id": "79f1944b",
     "title": "This Week in Star Citizen - October 12, 2026",
     "category": "NEWS",
@@ -636,6 +648,18 @@
     "summaryVersion": "0.10.3"
   },
   {
+    "id": "be00c824",
+    "title": "RSI Constellation Mk IV Celebration",
+    "category": "SCHIFFE",
+    "date": "2026-10-09T00:00:00.000Z",
+    "summary": "RSI-Beitrag mit dem Titel „RSI Constellation Mk IV Celebration“. Die Einzelheiten stehen in der Originalmeldung.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21336-RSI-Constellation-Mk-IV-Celebration",
+    "source": "RSI Comm-Link",
+    "ai": false,
+    "summaryBasis": "Titel",
+    "summaryVersion": "0.10.3"
+  },
+  {
     "id": "a8355f3",
     "title": "Alpha 4.10.2: RSI Discovery Month - Missions, Rewards, & Icons",
     "category": "PATCH NOTES",
@@ -654,18 +678,6 @@
     "date": "2026-10-09T00:00:00.000Z",
     "summary": "RSI-Beitrag mit dem Titel „RSI Discovery Month Digital Goodies Pack“. Die Einzelheiten stehen in der Originalmeldung.",
     "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21276-RSI-Discovery-Month-Digital-Goodies-Pack",
-    "source": "RSI Comm-Link",
-    "ai": false,
-    "summaryBasis": "Titel",
-    "summaryVersion": "0.10.3"
-  },
-  {
-    "id": "be00c824",
-    "title": "RSI Constellation Mk IV Celebration",
-    "category": "SCHIFFE",
-    "date": "2026-10-09T00:00:00.000Z",
-    "summary": "RSI-Beitrag mit dem Titel „RSI Constellation Mk IV Celebration“. Die Einzelheiten stehen in der Originalmeldung.",
-    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21336-RSI-Constellation-Mk-IV-Celebration",
     "source": "RSI Comm-Link",
     "ai": false,
     "summaryBasis": "Titel",
@@ -702,18 +714,6 @@
     "date": "2026-10-05T19:00:00.000Z",
     "summary": "Wochenüberblick vom 5. Oktober 2026. Die konkreten Themen stehen in der Originalmeldung.",
     "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21352-This-Week-In-Star-Citizen",
-    "source": "RSI Comm-Link",
-    "ai": false,
-    "summaryBasis": "Titel",
-    "summaryVersion": "0.10.3"
-  },
-  {
-    "id": "2670637a",
-    "title": "This Week in Star Citizen - September 28, 2026",
-    "category": "NEWS",
-    "date": "2026-09-28T18:00:00.000Z",
-    "summary": "Wochenüberblick vom 28. September 2026. Die konkreten Themen stehen in der Originalmeldung.",
-    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21342-This-Week-In-Star-Citizen",
     "source": "RSI Comm-Link",
     "ai": false,
     "summaryBasis": "Titel",
