@@ -1,5 +1,17 @@
 [
   {
+    "id": "6284ae11",
+    "title": "This Week In Star Citizen - December 14, 2026",
+    "category": "NEWS",
+    "date": "2026-12-14T20:50:03.000Z",
+    "summary": "Wochenüberblick vom 14. Dezember 2026. Die konkreten Themen stehen in der Originalmeldung.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21488-This-Week-In-Star-Citizen",
+    "source": "RSI Comm-Link",
+    "ai": false,
+    "summaryBasis": "Titel",
+    "summaryVersion": "0.10.3"
+  },
+  {
     "id": "d4b2dc82",
     "title": "This Week In Star Citizen - December 7, 2026",
     "category": "NEWS",
@@ -702,18 +714,6 @@
     "date": "2026-10-07T21:00:00.000Z",
     "summary": "Monatsbericht zur Entwicklung von Star Citizen für September 2026. Die behandelten Arbeiten stehen in der Originalmeldung.",
     "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21373-Star-Citizen-Monthly-Report-September-2026",
-    "source": "RSI Comm-Link",
-    "ai": false,
-    "summaryBasis": "Titel",
-    "summaryVersion": "0.10.3"
-  },
-  {
-    "id": "2058dded",
-    "title": "October 2026 Subscriber Promotions",
-    "category": "NEWS",
-    "date": "2026-10-06T17:00:00.000Z",
-    "summary": "RSI-Beitrag mit dem Titel „October 2026 Subscriber Promotions“. Die Einzelheiten stehen in der Originalmeldung.",
-    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21279-October-2026-Subscriber-Promotions",
     "source": "RSI Comm-Link",
     "ai": false,
     "summaryBasis": "Titel",
