@@ -1,5 +1,17 @@
 [
   {
+    "id": "9fdb18d4",
+    "title": "Behind The Ships",
+    "category": "SCHIFFE",
+    "date": "2026-12-16T17:10:02.000Z",
+    "summary": "RSI-Beitrag mit dem Titel „Behind The Ships“. Die Einzelheiten stehen in der Originalmeldung.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21493-Behind-The-Ships",
+    "source": "RSI Comm-Link",
+    "ai": false,
+    "summaryBasis": "Titel",
+    "summaryVersion": "0.10.3"
+  },
+  {
     "id": "6284ae11",
     "title": "This Week In Star Citizen - December 14, 2026",
     "category": "NEWS",
@@ -18,18 +30,6 @@
     "date": "2026-12-07T23:35:02.000Z",
     "summary": "Wochenüberblick vom 7. Dezember 2026. Die konkreten Themen stehen in der Originalmeldung.",
     "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21481-This-Week-In-Star-Citizen",
-    "source": "RSI Comm-Link",
-    "ai": false,
-    "summaryBasis": "Titel",
-    "summaryVersion": "0.10.3"
-  },
-  {
-    "id": "c9806739",
-    "title": "Behind The Ships",
-    "category": "SCHIFFE",
-    "date": "2026-12-04T16:15:03.000Z",
-    "summary": "RSI-Beitrag mit dem Titel „Behind The Ships“. Die Einzelheiten stehen in der Originalmeldung.",
-    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships",
     "source": "RSI Comm-Link",
     "ai": false,
     "summaryBasis": "Titel",
