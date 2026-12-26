@@ -37,6 +37,7 @@ const LEGACY_RELEASE_LINKS = new Map([
 ]);
 const PATCH_SEEDS = [
   // Official LIVE note reported while the community index was still stale.
+  { version: "Alpha 5.0", id: 21486, date: "2026-12-18T00:00:00.000Z", sourceUrl: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21486-Star-Citizen-Alpha-50" },
   { version: "Alpha 4.10.2", id: 21351, date: "2026-10-09T00:00:00.000Z", sourceUrl: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21351-Star-Citizen-Alpha-4102" },
   { version: "Alpha 4.10", id: 21293, date: "2026-08-26T18:00:00.000Z" },
   { version: "Alpha 4.9", id: 21245, date: "2026-07-15T18:00:00.000Z" },
