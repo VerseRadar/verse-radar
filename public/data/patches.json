@@ -1,5 +1,54 @@
 [
   {
+    "version": "Alpha 5.0",
+    "date": "2026-12-18T00:00:00.000Z",
+    "previous": "Alpha 4.10.3",
+    "summary": "Orison Relief Support bringt eine neue Reihe von Wiederaufbau-, Transport-, Herstellungs- und Kampfeinsätzen mit persönlichem Fortschritts- und Belohnungssystem. Siege of Orison wurde als Instancing-Mission überarbeitet und bietet eine geschlossene Mission für Spieler und Gruppe. Recco Battaglia erweitert das Missionsangebot mit storybasierten und wiederholbaren Aufträgen rund um Bergbau und Ressourcenlogistik. Instancing hält unterstützte Inhalte in separaten Instanzen für die jeweilige Gruppe und führt dafür neue Backend- und Skalierungslogik ein. Die experimentelle VR-Unterstützung wurde bei Headtracking, Cursor, Rendering und OpenXR erweitert. Die Bedienoberfläche des Frachtaufzugs wurde überarbeitet.",
+    "changes": [
+      {
+        "category": "Gameplay",
+        "title": "Orison Relief Support",
+        "description": "Neue Wiederaufbau- und Unterstützungsaufträge rund um Orison mit Ressourcen, Herstellung, Transport und Kampf."
+      },
+      {
+        "category": "Missionen",
+        "title": "Siege of Orison V2",
+        "description": "Die Mission wurde auf Instancing umgestellt und für Gruppen mit Checkpoints und überarbeiteten Gefechten neu aufgebaut."
+      },
+      {
+        "category": "Missionen",
+        "title": "Recco Battaglia",
+        "description": "Die Auftragsreihe umfasst Story- und wiederholbare Verträge rund um Bergbau, Verteidigung, Suche und Ressourcenlogistik."
+      },
+      {
+        "category": "Technik",
+        "title": "Instancing",
+        "description": "Geschlossene Instanzen für unterstützte Inhalte werden durch neue Backend- und Skalierungslogik ermöglicht."
+      },
+      {
+        "category": "VR",
+        "title": "Experimentelle VR-Unterstützung",
+        "description": "Headtracking, Stereo-Cursor, Rendering und OpenXR wurden weiterentwickelt."
+      },
+      {
+        "category": "Fracht",
+        "title": "Freight Elevator Kiosk",
+        "description": "Bedienung und Anzeige des Frachtaufzugs wurden angepasst."
+      },
+      {
+        "category": "Technik",
+        "title": "Stabilität und Fehlerbehebungen",
+        "description": "Der Patch enthält zahlreiche Crash-, Stabilitäts- und Performance-Korrekturen."
+      }
+    ],
+    "fullSummary": "Im Gameplay bringt der Patch mit Orison Relief Support eine neue Reihe von Wiederaufbau- und Unterstützungsaufträgen. Je nach Auftrag geht es um Ressourcensammlung, Herstellung, Transporte oder Kämpfe; der persönliche Fortschritt schaltet mehrere Belohnungen frei. Siege of Orison wurde als Instancing-Inhalt überarbeitet. Die Mission läuft in einer geschlossenen Instanz für die eigene Gruppe, nutzt Checkpoints und wurde bei Plattformen, Gegnern und Belohnungen angepasst. Die Auftragsreihe um Recco Battaglia wird fortgeführt. Ihre Aufträge führen durch Bergbau-, Verteidigungs-, Such- und Bergungsinhalte und schalten über Reputation weitere Verträge und Belohnungen frei. Instancing wird technisch durch einen neuen Broker und zusätzliche Skalierungsmechanismen unterstützt. Serverlast, Instanzverwaltung, Streaming und einige Performance-Bereiche wurden ebenfalls überarbeitet. Die experimentelle VR-Unterstützung erhält Verbesserungen für Headtracking, Stereo-Cursor, Kioske, Wasser-Rendering und OpenXR. Beim Freight Elevator Kiosk wurden Bedienung und Darstellung angepasst.",
+    "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21486-Star-Citizen-Alpha-50",
+    "sourceType": "Patch Notes",
+    "ai": false,
+    "summaryVersion": "0.6.8",
+    "note": "Deutsche Zusammenfassung der offiziellen Patch Notes. Kein offizieller RSI-Text."
+  },
+  {
     "version": "Alpha 4.10.3",
     "date": "2026-11-12T00:00:00.000Z",
     "previous": "Alpha 4.10.2",
