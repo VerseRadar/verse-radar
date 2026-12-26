@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:30:27.799Z",
+  "updatedAt": "2026-12-26T14:30:26.790Z",
   "source": "https://robertsspaceindustries.com/en/comm-link?sort=publish_new",
   "patchSource": "https://robertsspaceindustries.com/en/patch-notes",
   "mode": "live",
@@ -11,7 +11,7 @@
   "aiItems": null,
   "newsItems": null,
   "patchItems": 107,
-  "patchNewItems": 1,
+  "patchNewItems": 0,
   "patchNextPage": 61,
   "patchBackfillComplete": true,
   "patchDeferredSeedItems": 0,
