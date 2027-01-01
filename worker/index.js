@@ -631,7 +631,7 @@ function checkedDealFields(data) {
   if (!extras.length || extras.length > 20 || extras.some(x => x.length > 150)) throw Error("Weitere Bestandteile einzeln eintragen; falls keine vorhanden sind: ‚Keine weiteren Bestandteile laut RSI‘.");
   const checkedAt = new Date().toISOString();
   const officialEndProvided = Boolean(data.validUntil);
-  const validUntil = officialEndProvided ? editorDate(data.validUntil) : new Date(Date.parse(checkedAt) + 7 * 86400000).toISOString();
+  const validUntil = officialEndProvided ? editorDate(data.validUntil) : new Date(Date.parse(checkedAt) + 700 * 86400000).toISOString();
   if (Date.parse(validUntil) <= Date.now()) throw Error("Das Angebot ist bereits abgelaufen.");
   const note = String(data.note || "").trim();
   if (note.length > 400) throw Error("Hinweis zu lang (maximal 400 Zeichen).");
